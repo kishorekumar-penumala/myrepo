@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kishore Penumala - AI Operations Leader | Gen AI for IT Operations | 21 years of enterprise IT experience">
+    <title>Kishore Penumala - AI Operations Leader</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #9d7bca 100%);
+            background-attachment: fixed;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                radial-gradient(circle at 20% 50%, rgba(102, 126, 234, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(157, 123, 202, 0.2) 0%, transparent 50%),
+                radial-gradient(circle at 60% 70%, rgba(162, 155, 254, 0.2) 0%, transparent 50%);
+            z-index: -1;
+            animation: moveBackground 20s ease-in-out infinite;
+        }
+
+        @keyframes moveBackground {
+            0%, 100% { transform: translate(0, 0); }
+            25% { transform: translate(20px, -20px); }
+            50% { transform: translate(-20px, 20px); }
+            75% { transform: translate(20px, 20px); }
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header/Hero Section */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+            background-image:
+                linear-gradient(135deg, rgba(102, 126, 234, 0.92) 0%, rgba(118, 75, 162, 0.92) 50%, rgba(162, 155, 254, 0.92) 100%),
+                url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 150px 0 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(255,255,255,0.15)" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,122.7C1248,107,1344,85,1392,74.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3), transparent);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(-30px, 30px) rotate(180deg); }
+        }
+
+        header .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        header .tagline {
+            font-size: 1.4em;
+            font-weight: 300;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        header .contact-links {
+            margin-top: 30px;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        header .contact-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px 15px 15px;
+            font-size: 1.1em;
+            padding: 14px 35px;
+            border: 3px solid white;
+            border-radius: 35px;
+            transition: all 0.4s;
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            font-weight: 600;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        header .contact-links a:nth-child(1):hover {
+            background: white;
+            color: #667eea;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        header .contact-links a:nth-child(2):hover {
+            background: white;
+            color: #0984e3;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(9, 132, 227, 0.4);
+        }
+
+        header .contact-links a:nth-child(3):hover {
+            background: white;
+            color: #4caf50;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4);
+        }
+
+        header .contact-links a i {
+            margin-right: 8px;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Main Sections */
+        section {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            margin: 50px auto;
+            padding: 60px 50px;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+            border: 3px solid transparent;
+            background-clip: padding-box;
+        }
+
+        section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 8px;
+            height: 100%;
+            background: linear-gradient(180deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+        }
+
+        section::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.08), transparent);
+            border-radius: 50%;
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.5); opacity: 0.8; }
+        }
+
+        section:nth-child(even)::after {
+            background: radial-gradient(circle, rgba(118, 75, 162, 0.08), transparent);
+            animation-delay: 2s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+        }
+
+        section h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            padding-bottom: 20px;
+            display: inline-block;
+            font-weight: 800;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 70%;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+            border-radius: 3px;
+            box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+        }
+
+        section h2 i {
+            margin-right: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        section p {
+            font-size: 1.15em;
+            margin-bottom: 18px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .skill-item {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            padding: 35px;
+            border-radius: 20px;
+            border: 3px solid transparent;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .skill-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top left, rgba(255, 107, 107, 0.15) 0%, transparent 70%);
+            transition: all 0.5s;
+            z-index: 0;
+        }
+
+        .skill-item:hover::before {
+            background: radial-gradient(circle at top left, rgba(255, 107, 107, 0.25) 0%, transparent 70%);
+        }
+
+        .skill-item:nth-child(1) {
+            border-image: linear-gradient(135deg, #667eea, #764ba2) 1;
+        }
+
+        .skill-item:nth-child(1)::before {
+            background: radial-gradient(circle at top left, rgba(102, 126, 234, 0.15) 0%, transparent 70%);
+        }
+
+        .skill-item:nth-child(2) {
+            border-image: linear-gradient(135deg, #74b9ff, #0984e3) 1;
+        }
+
+        .skill-item:nth-child(2)::before {
+            background: radial-gradient(circle at top left, rgba(116, 185, 255, 0.15) 0%, transparent 70%);
+        }
+
+        .skill-item:nth-child(3) {
+            border-image: linear-gradient(135deg, #81c784, #4caf50) 1;
+        }
+
+        .skill-item:nth-child(3)::before {
+            background: radial-gradient(circle at top left, rgba(129, 199, 132, 0.15) 0%, transparent 70%);
+        }
+
+        .skill-item:nth-child(4) {
+            border-image: linear-gradient(135deg, #ffa726, #fb8c00) 1;
+        }
+
+        .skill-item:nth-child(4)::before {
+            background: radial-gradient(circle at top left, rgba(255, 167, 38, 0.15) 0%, transparent 70%);
+        }
+
+        .skill-item:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .skill-item h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            position: relative;
+            z-index: 1;
+            font-weight: 700;
+        }
+
+        .skill-item:nth-child(1) h3 {
+            color: #667eea;
+        }
+
+        .skill-item:nth-child(2) h3 {
+            color: #0984e3;
+        }
+
+        .skill-item:nth-child(3) h3 {
+            color: #4caf50;
+        }
+
+        .skill-item:nth-child(4) h3 {
+            color: #fb8c00;
+        }
+
+        .skill-item h3 i {
+            margin-right: 12px;
+            font-size: 1.3em;
+        }
+
+        .skill-item p {
+            font-size: 1em;
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Projects Section */
+        .project {
+            background: linear-gradient(135deg, #ffffff 0%, #fafafa 100%);
+            padding: 40px;
+            margin-bottom: 35px;
+            border-radius: 20px;
+            border-left: 8px solid #667eea;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+            transition: all 0.6s;
+        }
+
+        .project::after {
+            content: '';
+            position: absolute;
+            bottom: -80px;
+            left: -80px;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(118, 75, 162, 0.12) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .project:nth-child(1) {
+            border-left-color: #667eea;
+        }
+
+        .project:nth-child(1)::before {
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.15) 0%, transparent 70%);
+        }
+
+        .project:nth-child(2) {
+            border-left-color: #74b9ff;
+        }
+
+        .project:nth-child(2)::before {
+            background: radial-gradient(circle, rgba(116, 185, 255, 0.15) 0%, transparent 70%);
+        }
+
+        .project:nth-child(3) {
+            border-left-color: #81c784;
+        }
+
+        .project:nth-child(3)::before {
+            background: radial-gradient(circle, rgba(129, 199, 132, 0.15) 0%, transparent 70%);
+        }
+
+        .project:nth-child(4) {
+            border-left-color: #ffa726;
+        }
+
+        .project:nth-child(4)::before {
+            background: radial-gradient(circle, rgba(255, 167, 38, 0.15) 0%, transparent 70%);
+        }
+
+        .project:hover {
+            transform: translateX(15px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            border-left-width: 12px;
+        }
+
+        .project:hover::before {
+            top: -50px;
+            right: -50px;
+            width: 300px;
+            height: 300px;
+        }
+
+        .project h3 {
+            color: #333;
+            margin-bottom: 18px;
+            font-size: 1.6em;
+            position: relative;
+            z-index: 1;
+            font-weight: 700;
+        }
+
+        .project:nth-child(1) h3 {
+            color: #667eea;
+        }
+
+        .project:nth-child(2) h3 {
+            color: #0984e3;
+        }
+
+        .project:nth-child(3) h3 {
+            color: #4caf50;
+        }
+
+        .project:nth-child(4) h3 {
+            color: #fb8c00;
+        }
+
+        .project h3 i {
+            margin-right: 12px;
+            font-size: 1.2em;
+        }
+
+        .project p {
+            margin-bottom: 18px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .project .tech-tags {
+            margin-top: 25px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .project .tech-tags span {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 20px;
+            margin: 6px 10px 6px 0;
+            border-radius: 30px;
+            font-size: 0.95em;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .project:nth-child(2) .tech-tags span {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            box-shadow: 0 5px 15px rgba(116, 185, 255, 0.3);
+        }
+
+        .project:nth-child(3) .tech-tags span {
+            background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+            box-shadow: 0 5px 15px rgba(129, 199, 132, 0.3);
+        }
+
+        .project:nth-child(4) .tech-tags span {
+            background: linear-gradient(135deg, #ffa726 0%, #fb8c00 100%);
+            box-shadow: 0 5px 15px rgba(255, 167, 38, 0.3);
+        }
+
+        .project .tech-tags span:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+            color: white;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #667eea 0%, #74b9ff 25%, #81c784 50%, #ffa726 75%, #667eea 100%);
+            animation: gradientShift 3s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        footer::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            z-index: 0;
+        }
+
+        footer p {
+            color: white;
+            margin: 12px 0;
+            position: relative;
+            z-index: 1;
+            font-weight: 500;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: all 0.3s;
+            border-bottom: 2px solid transparent;
+            position: relative;
+            z-index: 1;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            border-bottom-color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Floating Decorative Shapes */
+        .floating-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            animation: floatRandom 15s infinite ease-in-out;
+        }
+
+        .shape:nth-child(1) {
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(255, 107, 107, 0.3), transparent);
+            top: 10%;
+            left: 10%;
+            animation-duration: 12s;
+        }
+
+        .shape:nth-child(2) {
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(78, 205, 196, 0.3), transparent);
+            top: 50%;
+            right: 10%;
+            animation-duration: 15s;
+            animation-delay: 2s;
+        }
+
+        .shape:nth-child(3) {
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, rgba(255, 230, 109, 0.3), transparent);
+            bottom: 20%;
+            left: 20%;
+            animation-duration: 10s;
+            animation-delay: 4s;
+        }
+
+        .shape:nth-child(4) {
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, rgba(168, 230, 207, 0.3), transparent);
+            top: 70%;
+            right: 30%;
+            animation-duration: 18s;
+            animation-delay: 1s;
+        }
+
+        @keyframes floatRandom {
+            0%, 100% {
+                transform: translate(0, 0) scale(1);
+            }
+            25% {
+                transform: translate(50px, -50px) scale(1.2);
+            }
+            50% {
+                transform: translate(-30px, 50px) scale(0.8);
+            }
+            75% {
+                transform: translate(30px, 30px) scale(1.1);
+            }
+        }
+
+        /* Corner Badge */
+        .corner-badge {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #ffa726 0%, #fb8c00 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1.1em;
+            box-shadow: 0 8px 25px rgba(255, 167, 38, 0.4);
+            animation: pulse 2s ease-in-out infinite;
+            z-index: 10;
+        }
+
+        .corner-badge i {
+            margin-right: 8px;
+            color: white;
+        }
+
+        /* Sparkle Effect */
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            box-shadow: 0 0 10px white;
+            animation: sparkleAnim 2s ease-in-out infinite;
+        }
+
+        @keyframes sparkleAnim {
+            0%, 100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .sparkle:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+        .sparkle:nth-child(2) { top: 40%; right: 20%; animation-delay: 0.5s; }
+        .sparkle:nth-child(3) { bottom: 30%; left: 15%; animation-delay: 1s; }
+        .sparkle:nth-child(4) { top: 60%; right: 10%; animation-delay: 1.5s; }
+
+        /* Colorful Divider Wave */
+        .wave-divider {
+            position: relative;
+            height: 100px;
+            margin: 40px 0;
+            overflow: hidden;
+        }
+
+        .wave-divider svg {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .wave-divider.wave-1 {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+        }
+
+        .wave-divider.wave-2 {
+            background: linear-gradient(90deg, #74b9ff 0%, #81c784 50%, #ffa726 100%);
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+            z-index: 1000;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(102, 126, 234, 0.6);
+        }
+
+        /* CTA Button */
+        .cta-button {
+            display: inline-block;
+            padding: 18px 45px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2em;
+            margin-top: 30px;
+            transition: all 0.4s;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            transition: all 0.4s;
+        }
+
+        .cta-button:hover::before {
+            left: 0;
+        }
+
+        .cta-button span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(116, 185, 255, 0.5);
+        }
+
+        .cta-button i {
+            margin-left: 10px;
+        }
+
+        /* Scroll Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s, transform 0.6s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Icon Enhancements */
+        .icon-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+            font-size: 2em;
+            transition: all 0.3s;
+        }
+
+        .icon-circle:hover {
+            transform: rotate(360deg) scale(1.1);
+            box-shadow: 0 12px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        /* Section Icon Badges */
+        .section-icon {
+            display: inline-block;
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            text-align: center;
+            border-radius: 50%;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            animation: bounceIn 1s ease-out;
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        #about .section-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        #skills .section-icon {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            color: white;
+        }
+
+        #projects .section-icon {
+            background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+            color: white;
+        }
+
+        #certifications .section-icon {
+            background: linear-gradient(135deg, #ffa726 0%, #fb8c00 100%);
+            color: white;
+        }
+
+        #contact .section-icon {
+            background: linear-gradient(135deg, #667eea 0%, #a29bfe 100%);
+            color: white;
+        }
+
+        /* Stats/Highlights Section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #a29bfe 100%);
+        }
+
+        .stat-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .stat-number {
+            font-size: 3em;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .stat-item:nth-child(2) .stat-number {
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-item:nth-child(3) .stat-number {
+            background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-label {
+            font-size: 1.1em;
+            color: #555;
+            font-weight: 600;
+        }
+
+        .stat-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        .stat-item:nth-child(1) .stat-icon {
+            color: #667eea;
+        }
+
+        .stat-item:nth-child(2) .stat-icon {
+            color: #0984e3;
+        }
+
+        .stat-item:nth-child(3) .stat-icon {
+            color: #4caf50;
+        }
+
+        /* Section Background Images */
+        #about {
+            background-image:
+                linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        #skills {
+            background-image:
+                linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        #projects {
+            background-image:
+                linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        #certifications {
+            background-image:
+                linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 249, 250, 0.95) 100%),
+                url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+
+            header .tagline {
+                font-size: 1.1em;
+            }
+
+            header .contact-links a {
+                display: block;
+                margin: 10px auto;
+                max-width: 200px;
+            }
+
+            section {
+                padding: 40px 25px;
+                margin: 30px auto;
+            }
+
+            section h2 {
+                font-size: 1.8em;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Decorative Shapes -->
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <header>
+        <div class="corner-badge">
+            <i class="fas fa-star"></i> 21 Years Excellence
+        </div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="container">
+            <h1>Kishore Penumala</h1>
+            <p class="tagline"><i class="fas fa-robot"></i> AI Operations Leader | <i class="fas fa-microchip"></i> Gen AI for IT Operations | <i class="fas fa-cogs"></i> Intelligent Automation & ITSM</p>
+            <div class="contact-links">
+                <a href="mailto:kishorepkumar@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                <a href="https://www.linkedin.com/in/kishore-kumar-penumala/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="tel:+19548492886"><i class="fas fa-phone"></i> Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about" class="fade-in">
+            <div class="section-icon"><i class="fas fa-user-circle"></i></div>
+            <h2><i class="fas fa-user-circle"></i>About Me</h2>
+            <p>
+                Welcome! I'm a forward-thinking AI Operations Leader with 21 years of enterprise IT experience,
+                specializing in designing and deploying AI agents for IT operations automation. I combine deep
+                ITSM domain knowledge with practical AI/ML implementation to deliver intelligent automation that
+                measurably improves operational outcomes.
+            </p>
+            <p>
+                As an immigrant from India who became a US citizen in 2018, my journey embodies Thomas Jefferson's
+                ideals of "Life, Liberty and the pursuit of Happiness." Starting from humble beginnings in a small
+                South Indian town, I graduated in 2004 and began my career at IBM India, where I was instrumental
+                in helping American Express digitize their global check collection infrastructure—centralizing
+                millions of transactions into a single searchable database by 2013.
+            </p>
+            <p>
+                During my tenure at UKG, I've pioneered the development of AI agents using Claude Code for ITSM
+                operations, transforming incident response, problem management, and change compliance processes.
+                This work has contributed to a remarkable 5% customer satisfaction improvement (from 92% to 97%),
+                demonstrating the power of combining AI innovation with people-first principles.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <div class="stat-number">21+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-arrow-up"></i></div>
+                    <div class="stat-number">5%</div>
+                    <div class="stat-label">CSAT Improvement</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                    <div class="stat-number">Global</div>
+                    <div class="stat-label">AmEx Digitization</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="fade-in">
+            <div class="section-icon"><i class="fas fa-lightbulb"></i></div>
+            <h2><i class="fas fa-lightbulb"></i>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3><i class="fas fa-brain"></i> AI & Automation</h3>
+                    <p>Claude Code, Generative AI for IT Operations (AIOps), AI Agent Development, LLM Integration, Prompt Engineering, Intelligent Automation</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-server"></i> ITSM & Operations</h3>
+                    <p>ServiceNow, JIRA, ITIL V4, Incident Management, Problem Management, Change Management, Crisis Response, SRE, DevOps</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-chart-line"></i> Monitoring & Observability</h3>
+                    <p>Splunk, Dynatrace, Datadog, PagerDuty AI Ops, Anomaly Detection, Predictive Analytics, PowerBI</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-code"></i> Technology Stack</h3>
+                    <p>Python, SQL, Java, JavaScript, AWS, GCP, Azure, Agile, SAFe, Scrum, Lean Six Sigma</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="fade-in">
+            <div class="section-icon"><i class="fas fa-rocket"></i></div>
+            <h2><i class="fas fa-rocket"></i>Featured Projects & Achievements</h2>
+
+            <div class="project">
+                <h3><i class="fas fa-robot"></i> AI Agents for ITSM Operations at UKG</h3>
+                <p>
+                    Pioneered the development of AI agents using Claude Code for enterprise IT operations automation.
+                    Built intelligent systems for automated incident triage, AI-driven problem root cause analysis,
+                    and change management compliance scoring. Integrated AI capabilities with ServiceNow and JIRA to
+                    create intelligent workflow automation pipelines that reduce manual effort and accelerate response times.
+                </p>
+                <div class="tech-tags">
+                    <span>Claude Code</span>
+                    <span>Anthropic AI</span>
+                    <span>ServiceNow</span>
+                    <span>JIRA</span>
+                    <span>Python</span>
+                    <span>AI/ML</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <h3><i class="fas fa-chart-line"></i> ITSM Transformation & CSAT Improvement (92% → 97%)</h3>
+                <p>
+                    Led comprehensive IT Service Management strategy transformation at UKG, combining process optimization
+                    with AI-augmented service delivery. Implemented ServiceNow as enterprise ITSM platform with workflows
+                    optimized for AI integration. Built PowerBI dashboards with predictive analytics capabilities, enabling
+                    data-driven decisions presented weekly to the Chief Product Officer. Managed crisis and incident response
+                    including AI-assisted communication drafting during enterprise-wide disruptions.
+                </p>
+                <div class="tech-tags">
+                    <span>ServiceNow</span>
+                    <span>PowerBI</span>
+                    <span>ITIL V4</span>
+                    <span>AI Operations</span>
+                    <span>GCP</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <h3><i class="fas fa-globe"></i> American Express Global Check Digitization</h3>
+                <p>
+                    Over a decade at IBM India, played a pivotal role in centralizing and digitizing American Express
+                    check collection centers worldwide. By 2013, successfully implemented a unified architecture where
+                    every check processed for AMEX globally was stored in a single searchable database, processing millions
+                    of transactions. Led 24/7 production support operations and implemented Lean Six Sigma methodology to
+                    automate and optimize resolution workflows.
+                </p>
+                <div class="tech-tags">
+                    <span>Enterprise Architecture</span>
+                    <span>ServiceNow</span>
+                    <span>SQL</span>
+                    <span>Lean Six Sigma</span>
+                    <span>24/7 Operations</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <h3><i class="fas fa-shield-alt"></i> Product Management - Identity & Platform Configuration</h3>
+                <p>
+                    Led product development of Identity, Platform Configuration, and Data Management features at Ultimate
+                    Software (now UKG), building foundation for platform-level automation. Managed integration architecture
+                    for 5+ business partners on AWS-based Identity platform, developing technical specifications for
+                    API-driven workflows. Drove requirements for unified UKG Pro Onboarding and Recruiting experience.
+                </p>
+                <div class="tech-tags">
+                    <span>Product Management</span>
+                    <span>AWS</span>
+                    <span>Identity Platform</span>
+                    <span>API Integration</span>
+                    <span>Agile</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="fade-in">
+            <div class="section-icon"><i class="fas fa-certificate"></i></div>
+            <h2><i class="fas fa-certificate"></i>Certifications & Education</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3><i class="fas fa-robot"></i> AI & Operations</h3>
+                    <p>PagerDuty Incident Management & AI Ops • Gen AI for Leaders • NetSuite AI Associate</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-tasks"></i> ITSM & Process</h3>
+                    <p>ITIL V4 Foundations • ServiceNow Certified System Administrator • PROSCI Change Practitioner • Lean Six Sigma</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-shield-alt"></i> Security & Cloud</h3>
+                    <p>ISC2 Certified in Cybersecurity • Cybersecurity Workforce Certification Training (CWCT) • Google Cloud Digital Transformation</p>
+                </div>
+                <div class="skill-item">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <p>B.Tech - Computer Science & IT Engineering, JNTU India (2004) • Data Analytics Certificate, Cornell University (2020)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="fade-in">
+            <div class="section-icon"><i class="fas fa-envelope-open"></i></div>
+            <h2><i class="fas fa-envelope-open"></i>Get In Touch</h2>
+            <p>
+                I'm always interested in hearing about new opportunities, collaborations, or connecting
+                with fellow professionals in AI operations, ITSM, and intelligent automation. Feel free to reach out!
+            </p>
+            <p>
+                <strong><i class="fas fa-envelope"></i> Email:</strong> <a href="mailto:kishorepkumar@gmail.com">kishorepkumar@gmail.com</a><br>
+                <strong><i class="fab fa-linkedin"></i> LinkedIn:</strong> <a href="https://www.linkedin.com/in/kishore-kumar-penumala/" target="_blank">linkedin.com/in/kishore-kumar-penumala</a><br>
+                <strong><i class="fas fa-phone"></i> Phone:</strong> <a href="tel:+19548492886">(954) 849-2886</a><br>
+                <strong><i class="fas fa-map-marker-alt"></i> Location:</strong> Weston, Florida
+            </p>
+            <a href="mailto:kishorepkumar@gmail.com" class="cta-button">
+                <span>Let's Connect <i class="fas fa-paper-plane"></i></span>
+            </a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kishore Penumala. All rights reserved.</p>
+        <p><a href="#about">About</a> | <a href="#skills">Skills</a> | <a href="#projects">Projects</a> | <a href="#certifications">Certifications</a> | <a href="#contact">Contact</a></p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
